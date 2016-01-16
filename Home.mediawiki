@@ -1,3 +1,7 @@
+最后更新时间 :01/17/2016
+
+同步WIKI： [https://wiki.secken.net/index.php/IAM%E4%BA%A7%E5%93%81%E6%9E%B6%E6%9E%84%E4%BC%9A%E8%AE%AE%EF%BC%88%E4%BC%9A%E8%AE%AE%E7%BA%AA%E8%A6%81%C2%B720160115%EF%BC%89 IAM产品架构会议（会议纪要·20160115）]
+
 = 会议最后黑板图： =
 
 [[File:https://wt-prj.oss.aliyuncs.com/92c5ec5ac6b1441fa9b90e58999a0148/7e2a269f-608a-44b6-9a8f-26f05888e17e.jpg]] # 现场会议纲要：
@@ -180,4 +184,6 @@ IAM可以把模块，集中到一台机器，也可以单独部署到多台机�
 * 如果用云服务，我们还是按照用户数量收费就行了。其他的市场的，就自己想吧！
 
 = 重新画的整体的图 =
+
+[[File:https://wt-prj.oss.aliyuncs.com/92c5ec5ac6b1441fa9b90e58999a0148/0c802dee-bedf-4268-8fe3-6f0d4164996b.png|frame|none]]
 
